@@ -8,7 +8,7 @@ The data set of French definitions to be manually curated was automatically deri
 
 * the Dictionnaire Grec-Français par M. A. Bailly. Digitized by Gérard Gréco avec le concours de André Charbonnet (Chaeréphon), Mark De Wilde et Bernard Maréchal (http://gerardgreco.free.fr/spip.php?article52&lang=fr), extracted and normalized by Philippe Verkerk, Eulexis Project (https://outils.biblissima.fr/en/eulexis)
 
-* Google translations of the Eulexis English short definitions (taken from Diogenes).
+* Google translations of the Eulexis English short definitions (taken from [Diogenes](https://d.iogen.es/d/)).
 
 Although the primary goal of the project is to develop the French short definitions, the curation process also affords an opportunity to improve the Eulexis English and German short definitions for the same Greek lemmas. 
 
