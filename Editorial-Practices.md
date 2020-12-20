@@ -6,7 +6,7 @@ The goal is to develop a curated set of open source French short definitions for
 
 The data set of French definitions to be manually curated was automatically derived from the following sources:
 
-* the Dictionnaire Grec-Français par M. A. Bailly. Digitized by Gérard Gréco avec le concours de André Charbonnet (Chaeréphon), Mark De Wilde et Bernard Maréchal (http://gerardgreco.free.fr/spip.php?article52&lang=fr), extracted and normalized by Philippe Verkerk, Eulexis Project (https://outils.biblissima.fr/en/eulexis)
+* Anatole Bailly's *Dictionnaire grec-français* ([page on Wikipedia](https://fr.wikipedia.org/wiki/Dictionnaire_grec-fran%C3%A7ais_%28Bailly%29)), digitized by Gérard Gréco with special help from André Charbonnet (Chaeréphon), Mark De Wilde and Bernard Maréchal (http://gerardgreco.free.fr/spip.php?article52&lang=fr), extracted and normalized by Philippe Verkerk, Eulexis Project (https://outils.biblissima.fr/en/eulexis)
 
 * Google translations of the Eulexis English short definitions (taken from [Diogenes](https://d.iogen.es/d/)).
 
