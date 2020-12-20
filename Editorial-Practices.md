@@ -19,7 +19,7 @@ Credit will be given collectively to all contributors to the effort.
 ### All Languages
 
 * Use the Comments field to document the sources used for editing a definition. (E.g. if you use the Gaffiot to find a translation for a Latin word in a definition, etc.)
-* If you are unsure of a definition and have questions you want to note, you can use the Comments field for this as well (and choose to skip rather than validate the lemma, which will save the comment to the updated file.)
+* If you are unsure of a definition and have questions you want to note, you can use the Comments field for this as well (and choose to skip rather than validate the lemma, which will save the comment to the updated file).
 * For people and place names, Helma recommends including an old fashioned Latin transliteration because it will help link to Latin dictionaries and other reference works, which often have more information. 
 
 
@@ -27,7 +27,7 @@ Credit will be given collectively to all contributors to the effort.
 
 * Where possible choose to edit and validate the Bailly definition over the automatically generated Eulexis translation, unless the Bailly entry is obviously not the correct one for the lemma. 
 
-* Expand abbreviations (e.g. 'fleuve' instead of 'fl.')
+* Expand abbreviations (e.g. 'fleuve' instead of 'fl.').
 
 ### German
 
@@ -36,5 +36,3 @@ Credit will be given collectively to all contributors to the effort.
 ### English
 
 * Try to limit corrections to clearly wrong definitions.
-
-
