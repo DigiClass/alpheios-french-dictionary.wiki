@@ -1,10 +1,8 @@
-# Abréviations
+## Problèmes et exemples à discuter
 
 Comment comprendre cette précision au début de la liste du Bailly ?
 
 > N. B. — Afin de ménager l’espace, on a couramment employé un grand nombre d’abréviations dont la solution n’offre aucune difficulté ; on n’a rassemblé dans la présente liste que celles qui pourraient être une cause d’embarras pour le lecteur.
-
-## Exemples à discuter
 
 Certaines abréviations risquent d'être particulièrement opaques dans des définitions courtes. Par exemple :
 
@@ -16,7 +14,7 @@ Certaines abréviations risquent d'être particulièrement opaques dans des déf
 | mt.         | montagne        |
 | R.          | Racine          |
 
-D'autres ne peuvent pas être développées systématiquement, car polysémiques. En particulier :
+D'autres ne peuvent pas être développées systématiquement, car polysémiques. En particulier :
 
 | Abréviation  |            Terme développé             |
 |--------------|----------------------------------------|
