@@ -21,7 +21,11 @@ Credit will be given collectively to all contributors to the effort.
 * Use the Comments field to document the sources used for editing a definition. (E.g. if you use the Gaffiot to find a translation for a Latin word in a definition, etc.)
 * If you are unsure of a definition and have questions you want to note, you can use the Comments field for this as well (and choose to skip rather than validate the lemma, which will save the comment to the updated file).
 * For people and place names, Helma recommends including an old fashioned Latin transliteration because it will help link to Latin dictionaries and other reference works, which often have more information. 
-
+* **Length** of translations: aim at a max. length of 75-80 characters.
+* **Repetitions**: if unnecessary repetitions are found in a translation they should be removed. For example, the translation of παχύς « épais, gros, fort ; opulent, riche ; épaissi, épais » should become « épais, gros, fort ; opulent, riche».
+* Verbs whose meaning change at **middle/transitive/intransitive** form: indicate in brackets to which voice a certain meaning applies. For example, the translation of λοχάω « dresser des embûches ; occuper ou intercepter par une embuscade ; se mettre en embuscade » should become 
+« dresser des embûches ; occuper ou intercepter par une embuscade ; (moy.) se mettre en embuscade ». 
+* To indicate distinctions between major senses of a word use the sign " | ", and keep " ; " to distinguish between minor senses. For example, the translation of ἀποχώρησις « tranquillité, calme, repos ; paix ; loisir ; placidité ; silence ; solitude ; action de faire cesser » should become « tranquillité, calme, repos ; paix ; loisir ; placidité ; silence ; solitude | action de faire cesser ».
 
 ### French 
 
